@@ -26,8 +26,8 @@ The source miss ledger is not included in this repository. Private chat URLs wer
 sha256sum -c SHA256SUMS
 ```
 
-Checksums in `SHA256SUMS` were computed on 29 November 2026 at the time of publication. Compare them against a fresh hash of each downloaded file; a match certifies byte-for-byte integrity, not authorship.
+Checksums in `SHA256SUMS` were computed on 29 November 2026 at the time of publication; the `README.md` entry was updated on 25 December 2026 with the license change. Compare them against a fresh hash of each downloaded file; a match certifies byte-for-byte integrity, not authorship.
 
 ## License
 
-All rights reserved unless otherwise noted by the repository owner.
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. See `LICENSE`.
